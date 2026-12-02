@@ -624,19 +624,12 @@ h1, h2, h3, h4, p, li, span, a {
    ========================================================================== */
 .contact-form {
     max-width: 520px;
-    margin: 0;
+    margin: 0 auto;
     display: flex;
     flex-direction: column;
     gap: 14px;
 }
 
-.contact-form button {
-    border: none;
-    cursor: pointer;
-    align-self: flex-start;
-    font-family: 'Inter', sans-serif;
-    font-size: 0.95rem;
-}
 .contact-form input[type="text"],
 .contact-form input[type="email"],
 .contact-form textarea {
